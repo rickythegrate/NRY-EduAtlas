@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "02-errores",
+  "date": "2026-12-01",
+  "video": "javascript:alert(1)",
+  "actors": [
+    {
+      "id": "a-sin-home",
+      "name": "Actor sin home válido",
+      "kind": "servicio-publico",
+      "home": "no-existe",
+      "observaciones": [
+        {
+          "fecha": "2026-12-01",
+          "texto": "Contacto privado: alguien@ejemplo.cl",
+          "t": -5
+        }
+      ]
+    },
+    {
+      "id": "ciclo-1",
+      "name": "Ciclo 1",
+      "kind": "servicio-publico",
+      "home": "ciclo-2"
+    },
+    {
+      "id": "ciclo-2",
+      "name": "Ciclo 2",
+      "kind": "servicio-publico",
+      "home": "ciclo-1"
+    }
+  ],
+  "relations": [
+    {
+      "from": "ciclo-1",
+      "to": "ciclo-2",
+      "type": "financia",
+      "monto": -100
+    }
+  ]
+}

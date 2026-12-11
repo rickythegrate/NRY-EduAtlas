@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="EduAtlas">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5fd4e8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#5fd4e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="body" cx="35%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7c8d96"/>
+    </radialGradient>
+    <path id="route" d="M300 190 Q430 60 600 160"/>
+    <path id="route2" d="M600 160 Q760 260 905 120"/>
+  </defs>
+  <rect width="1200" height="320" fill="#04070b"/>
+  <g stroke="#5fd4e8" stroke-opacity=".07">
+    <path d="M0 40H1200M0 120H1200M0 200H1200M0 280H1200"/>
+    <path d="M100 0V320M300 0V320M500 0V320M700 0V320M900 0V320M1100 0V320"/>
+  </g>
+  <g fill="none" stroke="#cfe9f1" stroke-opacity=".28" stroke-dasharray="9 6">
+    <circle cx="600" cy="160" r="70"/>
+    <circle cx="600" cy="160" r="125"/>
+    <circle cx="600" cy="160" r="185"/>
+  </g>
+  <circle cx="600" cy="160" r="150" fill="url(#glow)"/>
+  <circle cx="600" cy="160" r="22" fill="url(#body)"/>
+  <circle cx="530" cy="110" r="9" fill="#f2f8fa"/>
+  <circle cx="676" cy="113" r="9" fill="#f2f8fa"/>
+  <circle cx="470" cy="215" r="8" fill="#a3e635"/>
+  <circle cx="725" cy="228" r="8" fill="#a78bfa"/>
+  <circle cx="300" cy="190" r="12" fill="#f2f8fa"/>
+  <circle cx="905" cy="120" r="12" fill="#e879f9"/>
+  <g fill="#ffd27a">
+    <circle r="3.2"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+    <circle r="3.2"><animateMotion dur="5s" begin="-2.5s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+    <circle r="3.2"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#route2"/></animateMotion></circle>
+    <circle r="3.2"><animateMotion dur="6s" begin="-3s" repeatCount="indefinite"><mpath href="#route2"/></animateMotion></circle>
+  </g>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" fill="#6f8b96" font-size="13" letter-spacing="2">
+    <text x="24" y="30">A0</text><text x="1150" y="30">CZ100</text>
+    <text x="24" y="304">TERRA INCOGNITA</text><text x="1056" y="304">BA50 · 2026</text>
+  </g>
+</svg>
